@@ -198,6 +198,8 @@ This avoids embedding long-lived AWS credentials in application or notebook code
 
 A Databricks SQL dashboard was created on top of the Gold layer.
 
+![CFPB Consumer Complaints Dashboard](docs/cfpb_dashboard.png)
+
 The dashboard includes:
 
 - Total complaints
