@@ -6,14 +6,7 @@ The pipeline processes more than **17 million consumer complaint records**, supp
 
 ## Architecture
 
-```markdown
-
-## Architecture
-
 ![CFPB Consumer Complaints Lakehouse Architecture](architecture/cfpb_lakehouse_architecture.png)
-```text
-CFPB Consumer Complaint API
-...
 
 ```text
 CFPB Consumer Complaint API
