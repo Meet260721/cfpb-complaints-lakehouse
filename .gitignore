@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+.idea/
+.DS_Store
+
+# Local/raw datasets - never commit large CFPB data files
+*.csv
+*.parquet
+
+# Local secrets and AWS credentials
+.aws/
+*.pem
